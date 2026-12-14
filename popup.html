@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ML Lens</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <h1>ML Lens</h1>
+        <p class="subtitle">arXiv · Hugging Face · GitHub previews</p>
+      </div>
+      <label class="toggle">
+        <input type="checkbox" id="hoverToggle" checked />
+        <span>Hover</span>
+      </label>
+    </header>
+
+    <div class="controls">
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Filter saved papers, models, repos..."
+      />
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-filter="all" type="button">All</button>
+        <button class="tab" data-filter="arxiv" type="button">Papers</button>
+        <button class="tab" data-filter="hf" type="button">HF</button>
+        <button class="tab" data-filter="github" type="button">GitHub</button>
+      </div>
+    </div>
+
+    <main id="listContainer" class="list"></main>
+
+    <details class="settings">
+      <summary>Settings (optional GitHub token)</summary>
+      <div class="settings-body">
+        <p class="hint">
+          GitHub allows 60 unauthenticated lookups/hour. Add a personal token only if you hit rate limits.
+        </p>
+        <div class="token-row">
+          <input type="password" id="tokenInput" placeholder="ghp_..." />
+          <button id="saveTokenBtn" class="btn" type="button">Save</button>
+        </div>
+      </div>
+    </details>
+
+    <footer class="footer">
+      <span id="countLabel" class="count">0 saved</span>
+      <button id="exportBtn" class="btn" type="button">Copy Markdown</button>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
