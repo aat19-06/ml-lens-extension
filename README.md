@@ -2,6 +2,8 @@
 
 A Chrome / Edge (Manifest V3) browser extension that previews **arXiv**, **Hugging Face**, and **GitHub** links on hover and saves them to a unified **ML Reading List**.
 
+![ML Lens Preview](assets/preview.png)
+
 ## Features
 
 - **Unified Hover Preview Cards** (Shadow DOM isolated):
